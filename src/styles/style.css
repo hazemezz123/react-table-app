@@ -1,0 +1,63 @@
+.resizer {
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 5px;
+  background: #27bbff;
+  cursor: col-resize;
+  user-select: none;
+  touch-action: none;
+  border-radius: 6px;
+}
+
+.resizer.isResizing {
+  background: #2eff31;
+  opacity: 1;
+}
+
+*:hover > .resizer {
+  opacity: 1;
+}
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ddd;
+}
+
+.custom-table th,
+.custom-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.custom-table .date-cell {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.custom-table thead {
+  background-color: #f7f7f7;
+}
+
+.resizer {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 5px;
+  cursor: col-resize;
+  background: transparent;
+  user-select: none;
+  touch-action: none;
+}
+
+.resizer:hover {
+  background: #ccc;
+}
+
+.isResizing {
+  background: #3182ce;
+}
